@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hello, I'm PixelStorm20 🌱
 
-<!--
-**PixelStorm20/PixelStorm20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Site reliability engineer. Code and coffee.
 
-Here are some ideas to get you started:
+**Random fact:** I read changelogs for fun.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** Speaks Hungarian & Vietnamese
+
+**A few things about me:** Site reliability engineer · TypeScript & React.
+
+**On my radar:** developer tooling and Linux
+
+**Beyond code:** Enjoys thrifting. Will happily debate editor themes.
+
+Have a good one!
